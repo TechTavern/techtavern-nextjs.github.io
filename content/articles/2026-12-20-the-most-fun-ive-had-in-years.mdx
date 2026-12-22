@@ -1,81 +1,97 @@
 ---
-title: "From 100 Commits to 18,630: The Most Fun I've Had in Years"
+title: "From 100 Commits to 18,630: Doing the Work of a Whole Organization"
 date: "2026-12-20"
 slug: "the-most-fun-ive-had-in-years"
-excerpt: "My GitHub graph went from 100 contributions in 2024 to more than 18,000 in 2026. Behind that number are dungeon generators, multiplayer game worlds, starships, and a CTO who finally has time to play again."
-tags: ["ai-assisted-development", "ai-agents", "claude-code", "developer-workflows", "game-development", "engineering-leadership"]
-featuredImage: "/images/adventures-in-code-contributions.webp"
-ogTitle: "From 100 Commits to 18,630: The Most Fun I've Had in Years"
-ogDescription: "Three years of GitHub contributions lined up against AI model releases, and what happened when a CTO who missed building got the time to make games again."
-ogImage: "/images/adventures-in-code-contributions.webp"
+excerpt: "My GitHub graph went from 100 contributions in 2024 to more than 18,000 in 2026. Most of that was client work on agent harnesses, workflows, and security, and I did it while still doing the CTO job that never shows up on the graph."
+tags: ["ai-assisted-development", "ai-agents", "agent-architecture", "software-engineering", "developer-workflows", "engineering-leadership"]
+featuredImage: "/images/from-100-commits-to-18630.webp"
+ogTitle: "From 100 Commits to 18,630: Doing the Work of a Whole Organization"
+ogDescription: "A CTO looks back at a year of building with AI agents, from multi-agent harnesses and bulk workflows to nonprofit housing tools, plus all the work GitHub never sees."
+ogImage: "/images/from-100-commits-to-18630.webp"
 draft: false
 ---
-I pulled up my GitHub contribution graph the other day and had to laugh. 2024 is almost entirely empty squares, 100 contributions for the whole year spread across 46 days. 2025 sits dark for seven months and then lights up in August. 2026 is a solid wall of green, with 18,630 contributions as of this morning. There have been five days this year when I didn't commit anything.
+I pulled up my GitHub contribution graph the other day and had to laugh. 2024 is almost entirely empty squares, 100 contributions for the whole year. 2025 sits dark for seven months and then lights up in August. 2026 is a solid wall of green, with 18,630 contributions as of this morning.
 
-I could tell this as a productivity story, and part of it is one. But when I look at all that green, what I see is dungeons, starships, and a multiplayer game I first tried to write in 2012. I'm having a blast. This is some of the most fun I've had in years, maybe in my whole career.
+It's a silly number, and I'll get to why you shouldn't trust it. But it made me go back and look at what I'd actually been doing all year, and that surprised me more than the count did. I've been designing and building systems I would have needed a team for a few years ago. I've done it while still being a CTO, with all the planning, meetings, and contracts that come with that.
 
-## A CTO who missed building
-
-I haven't been a full-time engineer in about fifteen years. I've spent most of that time at the CTO level, leading teams through intelligence work, national digital archives, and humanitarian AI. I like to think I kept my hand in. I reviewed code, argued about architecture, and wrote enough of my own to keep my skills from going completely stale.
-
-Finding the time was the hard part. Real software needs long, uninterrupted stretches, and a CTO's calendar is meetings, budgets, hiring, and whatever caught fire that morning. When I did clear an evening, I'd spend half of it remembering where I left off and the other half fighting my dev environment.
-
-That hurt at work, but it hurt more with the personal stuff. I've always kept a running list of games, tools, and odd little apps I wanted to build, and most of them never left the list.
-
-In November 2012 I started writing a MUD in Go. (A MUD is a multi-user dungeon, the text-based online games that came before modern MMOs.) The commit from day two says "Basic chat finnally works," typo and all. A couple of weeks later I had usernames, a quit command, and a refactor I never finished. Then it sat there for thirteen years.
+I've heard this called full stack development, and I don't think that covers it anymore. In one day I might work on product decisions, architecture, code, a security review, and documentation, then get on a call about contract terms. Most places I've worked, that's several departments.
 
 ## What the graph shows
 
-I combined three years of screenshots into one image and annotated it from my commit history. I added the dates of the model releases that mattered to me, plus a strip under 2025 and 2026 showing which AI tool co-authored my commits each week.
+I haven't been a full-time engineer in about fifteen years. I've led teams through intelligence work, national digital archives, and humanitarian AI, and I like to think I kept my hand in the code as much as I could. There was never much time for it. Real software takes long, uninterrupted stretches, and a CTO's calendar is mostly meetings, budgets, hiring, and whatever caught fire that morning.
+
+I combined three years of screenshots into one image and marked it up with project milestones and the AI model releases that mattered to me.
 
 ![Annotated GitHub contribution graphs for 2024, 2025, and 2026, showing growth from 100 to 859 to 18,630 contributions, with project milestones, AI model release dates, and a weekly strip showing which AI model co-authored commits](/images/github-contributions-2024-2026-annotated-v2.webp)
 
-The late summer of 2024 flickers a little. I was building small multi-agent crews to summarize news, analyze policy documents, and document codebases. AI was the thing I was building, and I was still typing nearly all the code myself. My longest streak that year was five days.
+In 2024 I was building with AI, but I was still typing nearly all the code myself. I started using coding agents in earnest after GPT-5 came out in August 2025. Then Claude Opus 4.5 arrived that November, and by the new year I was working in a completely different way.
 
-Spring 2025 brought the first agentic command-line tools, with Codex CLI in April and Claude Code's general release in May. You can see me kicking the tires with a couple of small React experiments, and then nothing for three months. The tools were interesting, but they weren't good enough yet to change how I worked.
+About 60 percent of this year's contributions went into client work. My clients have ranged from Coherent Global, a software company, to housing nonprofits and animal shelters here in Virginia. When I went back through those repositories I counted more than 6,000 commits of mine since March.
 
-GPT-5 changed that. It came out on August 7, 2025, and five days later I started rebuilding [OptionalRule](https://www.optionalrule.com), my tabletop RPG blog. Two weeks after that I started on Tech Tavern, the site you're reading right now. August 2025 alone had nearly three times as many contributions as all of 2024.
+I won't get into anyone's specific products or services here. The kinds of engineering involved are what I'd like to talk about, since I couldn't have taken most of it on by myself before.
 
-Opus is where it really took off. Anthropic released Claude Opus 4.5 in late November 2025, and over the holiday break I went back to that MUD from 2012 and started over. By the end of February it had more than 1,100 commits. It also has a good deal more than chat and a quit command.
+## Building a multi-agent harness
 
-There's a fun detail buried in my history too. Claude Code signs its commits with a co-author line that names the model, so my repos hold a record of which model I was using and when. From Opus 4.7 on, every new Opus release shows up in my commits on the day it shipped. Apparently I'm a kid on Christmas morning about this stuff.
+The biggest single effort has been a multi-agent harness, with more than 3,700 commits and close to a thousand test files. Nearly all of those commits are mine, though agents did much of the typing.
 
-## What I've been playing with
+If you haven't run into the term, a harness is the software around the model. It decides which tools the model can use, what it remembers, when it hands work to another agent, and what to do when a step fails halfway through. Take something as ordinary as a meeting brief. The agent has to pull from a calendar, email, customer records, and call history. Each of those has its own permissions and its own ways of breaking, and you still have to be able to show where every claim came from.
 
-Of the roughly 7,400 commits in my own repos this year, about 5,400 went into games and tabletop projects. More than half of those landed after 6 p.m. or before 8 a.m., and weekends got as much attention as any weekday. That's what a hobby looks like once it finally has room.
+A lot of the year went into problems like that. Long conversations have to be compacted, and it's surprisingly hard to do that without dropping the one detail somebody needed. I built memory that carries over between sessions, sync across devices, and a sandbox where agents can run code safely.
 
-The one that's eaten the most evenings lately is procedural dungeon generation for old-school D&D-style play, what the hobby calls OSR. Scattering rooms on a grid is easy. Generating a dungeon that feels like somebody built it for a reason is a wonderful problem. Mine plans the whole complex before it carves a single level, links the floors together, and can lay out a labyrinth corridors first and then find places for the rooms. Around that sits a turn-based party game with tactical combat and first-edition style rules. It's taken more than 2,000 commits since August, and I still generate dungeons just to see what comes out.
+I also got some of it wrong. This summer I ripped out an entire document-generation subsystem because a second design turned out to be better. A few years ago I'd have had a hard time justifying that much thrown-away work to anybody, including myself. This time I could build the alternative, compare the two, and move on.
 
-The MUD grew into its own corner of the hobby, multiplayer and procedurally generated game worlds. It has another 2,000 commits this year. It runs on a tabletop rules system I wrote myself, inspired by gritty games like Harnmaster and Ironsworn, in a haunted frontier setting I've been writing alongside it. Then I built AI characters that log in over telnet like any other player, each with its own personality, and explore, fight, and talk to whoever's around. I can't tell you how happy that would have made me in 2012.
+## Workflows and bulk processing
 
-This month it's procedural starships in Blender. My first attempts were terrible. My own notes describe one batch as "inoffensive but bland, mostly sticks," and a later one came out looking like a boat. So I threw out the approach and started again with a kit of modular parts. I spent evenings on this for no better reason than wanting to see a good spaceship at the end of it.
+The second big area is workflow orchestration, which mostly means running long, multi-step AI processes over large sets of documents and spreadsheet rows, with people approving things along the way.
 
-Around those are a space command RPG, a local text-to-speech interface on an open model, and a personal assistant framework I keep tinkering with. My biggest day ever was Saturday, November 21, with 293 contributions, and almost none of it was client work. Most of it was me rebuilding parts of my RPG blog because I felt like it.
+Getting an AI step to run once doesn't take much. When you have a lot of them, servers restart in the middle of a run and two workers try to claim the same job. Or somebody goes on vacation while an approval is waiting on them. The system has to pick up where it left off, and it had better not send the same email twice.
 
-Not all of it ships. Some of these are experiments I'll never open again, and that's fine. Being able to try an idea in an evening, laugh at the result, and throw it away is a big part of the fun.
+So I've spent months on job leases, retries, recovery, concurrency limits, and audit history. I built checkpoints that record a person's decision and resume the run from there. I also built replay tests, so when we change a workflow we can check that it still does what it did before. I've understood how systems like this should work for a long time, but I never had the hours to build one myself.
 
-## The fun follows me to work
+Alongside that I've been working on shared ticketing for people and agents. Both can claim work, hand it off, or ask for a decision, and there's a record of who did what and on whose behalf. My rule is that an agent acting for you should never have more authority than you do. That's easy to say, but it meant changing the database, the API, the client library, the web interface, and a command-line tool together.
 
-About 60 percent of this year's contributions landed in client repositories, so you can see the volume in the graph but not the projects. March was the peak, with 4,093 contributions in a single month and roughly 3,200 of them client work.
+## Security
 
-I'm probably undermining myself by saying this, but I deliver far more to my clients than I signed up for. Nobody asked me to. It just feels so good to get things done. An idea for improving a client's system used to mean a proposal, an estimate, and a few weeks of somebody's time. Now I can often build a working version and show them, then we decide together whether it's worth keeping.
+Security ran through all of this work. This year I've worked on tenant isolation, authentication, encryption with key rotation, keeping secrets on the server, and a steady stream of dependency fixes. I've also written up security and logging reviews. Agents make it harder, because you also have to think about what a model can see, what it can call, and what evidence it leaves behind.
 
-Some of my favorite work this year is the kind of mission-driven software Tech Tavern exists for. I built a decision-tree app that helps officials connect people with housing services, and a tool that checks casefiles against program requirements. Neither would have happened at this pace two years ago, at least not with me writing it.
+AI helps a great deal with this, but I don't let it grade its own homework. I have separate agents review the work from different angles, I run automated checks, and I read the results myself. I wrote about some of the ways this goes wrong in [pathologies of agentic development at scale](/articles/2026/09/23/pathologies-of-agentic-development-at-scale/), and I'm a lot more careful when the change touches an access rule.
 
-The speed comes with its own problems, and I've written about the [pathologies of agentic development at scale](/articles/2026/09/23/pathologies-of-agentic-development-at-scale/) and how I organize work around a [home repo](/articles/2026/11/12/the-home-repo-pattern/). Going faster only helps if the judgment keeps up. That's still my job, and it's the part that fifteen years of leading teams prepared me for.
+## Working with a team
 
-## A caveat about counting
+The harness was mostly me, but much of the rest is in large, shared codebases in C#, TypeScript, and Rust, with around two dozen other developers. My changes go through review like anyone's.
 
-Commit counts are a terrible measure of productivity, and I know it. Agents commit in small increments, usually more often than I ever would by hand, so a commit in 2026 isn't the same unit as a commit in 2024. If you discount the recent numbers heavily, I wouldn't argue.
+A lot of my old job shows up here. I have close to 600 planning and design documents in those repositories, and since November I've recorded 26 architecture decisions that say what we chose and why. I care about that more than I used to. An agent will happily build on a vague decision, and by the time you notice, it's in five places. It's a big part of why I organize work around a [home repo](/articles/2026/11/12/the-home-repo-pattern/).
 
-The count I trust more is active days. That went from 46 in 2024 to 110 in 2025 to 349 this year. Some days I touched a client system, some days a game, but nearly every day I built something.
+## Housing, shelters, and nonprofits
 
-I also know that a 175-day streak looks like a warning sign on paper. It's a fair thing to watch. For me, though, most of those days don't feel like work in the draining sense. A lot of them are play.
+The big platforms take most of the commits, but some of the work I'm proudest of is much smaller.
 
-## The list is still longer than my time
+When somebody facing homelessness turns up at a clinic, a school, or a library, the staff there often don't know who to call. I've been working with housing organizations in the Richmond area on a tool that walks those staff through a few questions and points them to the right service. It doesn't collect any personal information about the person being helped. The housing experts can edit the questions and answers themselves, so they don't have to wait on me when something changes.
 
-I still can't get to everything I want to do. The list keeps growing, partly because finishing things gives me more ideas. But most days now I wake up excited about what I get to work on, and I'd missed that more than I realized.
+I also built an agentic policy analysis engine. Housing policy has shifted constantly over the last few years, and most of the people who depend on it are too busy serving families to read every notice. The engine follows federal records, HUD publications, state and local policy, and news, and pulls them together into reports. Housing organizations in Virginia have used it to keep up with the changes.
 
-If you're a leader who drifted away from building the way I did, pick the project that's been on your someday list the longest and give it an evening. Make it the silly one, the one with no business case. Mine waited thirteen years.
+Not all of it has worked out. I built a prototype that used models to check casefiles against program requirements, and I never got to the point where I trusted it. I've stopped work on that version and I'm starting over with a plain form scanner that doesn't use AI at all.
 
-I'd love to hear whether your graph looks anything like mine, and what you've finally gotten around to building.
+For nonprofit animal shelters the work has been advisory. I train staff on practical, responsible ways to use AI, and I've looked into whether the systems they already pay for can share data so people can stop typing everything twice. I've drafted AI governance policies for nonprofits too. Quite often my advice is to hold off on building anything.
+
+## What GitHub never sees
+
+That's only the work that landed in GitHub. For most of my management career, hardly any of my work would have. I was writing strategy, architecture plans, and specifications, and talking to people. I still do all of that. I set technical direction with leadership, work things out between partners, and negotiate contracts, and you won't find any of it on that graph.
+
+A fair amount of building doesn't show up there either. I run Tech Tavern on an agentic harness I put together myself, with a front-desk agent that passes work to specialists for things like research, communications, and planning. I do the same for Optional Rule Games, my tabletop and game business. I've also built up a library of skills, which are reusable instructions that teach an agent how I want a job done.
+
+## And I still get to play
+
+On top of all that, I've kept up my hobbies, which still amazes me a little. About 5,400 of this year's commits went into games and tabletop projects, more than half of them in the evening or early morning. I have a procedural dungeon generator I can't leave alone, and I finally got to build the multiplayer text game I first tried to write in 2012. Optional Rule has turned into a small cottage industry.
+
+Those projects used to be the first thing to go when work got busy, and I missed them more than I realized. They're also where I try my odd ideas first, since nobody's waiting on the result.
+
+## About that number
+
+Commit counts are a terrible measure of productivity. Agents commit in small increments, far more often than I would by hand, so you can't really compare a commit in 2026 to one in 2024. If you want to discount the recent numbers heavily, I wouldn't argue.
+
+I also don't think one person replaces a team. I can cover a lot more ground now, but I learned what to build and where it's likely to break from decades of working with good people. I still need them to tell me when I'm wrong.
+
+For most of my career I could see something that ought to be built and then had to wait on a budget, a hire, or a gap in my calendar. Now I can usually just start. I still can't get to everything I want to do, but it feels so good to get things done, and this is the most fun I've had in years.
+
+If you're a technical leader who drifted away from building the way I did, pick a problem you've been meaning to staff and take a serious run at it yourself. I'd love to hear how it goes.
