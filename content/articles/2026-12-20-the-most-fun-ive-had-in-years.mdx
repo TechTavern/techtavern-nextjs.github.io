@@ -1,0 +1,81 @@
+---
+title: "From 100 Commits to 18,630: The Most Fun I've Had in Years"
+date: "2026-12-20"
+slug: "the-most-fun-ive-had-in-years"
+excerpt: "My GitHub graph went from 100 contributions in 2024 to more than 18,000 in 2026. Behind that number are dungeon generators, multiplayer game worlds, starships, and a CTO who finally has time to play again."
+tags: ["ai-assisted-development", "ai-agents", "claude-code", "developer-workflows", "game-development", "engineering-leadership"]
+featuredImage: "/images/adventures-in-code-contributions.webp"
+ogTitle: "From 100 Commits to 18,630: The Most Fun I've Had in Years"
+ogDescription: "Three years of GitHub contributions lined up against AI model releases, and what happened when a CTO who missed building got the time to make games again."
+ogImage: "/images/adventures-in-code-contributions.webp"
+draft: true
+---
+I pulled up my GitHub contribution graph the other day and had to laugh. 2024 is almost entirely empty squares, 100 contributions for the whole year spread across 46 days. 2025 sits dark for seven months and then lights up in August. 2026 is a solid wall of green, with 18,630 contributions as of this morning. There have been five days this year when I didn't commit anything.
+
+I could tell this as a productivity story, and part of it is one. But when I look at all that green, what I see is dungeons, starships, and a multiplayer game I first tried to write in 2012. I'm having a blast. This is some of the most fun I've had in years, maybe in my whole career.
+
+## A CTO who missed building
+
+I haven't been a full-time engineer in about fifteen years. I've spent most of that time at the CTO level, leading teams through intelligence work, national digital archives, and humanitarian AI. I like to think I kept my hand in. I reviewed code, argued about architecture, and wrote enough of my own to keep my skills from going completely stale.
+
+Finding the time was the hard part. Real software needs long, uninterrupted stretches, and a CTO's calendar is meetings, budgets, hiring, and whatever caught fire that morning. When I did clear an evening, I'd spend half of it remembering where I left off and the other half fighting my dev environment.
+
+That hurt at work, but it hurt more with the personal stuff. I've always kept a running list of games, tools, and odd little apps I wanted to build, and most of them never left the list.
+
+In November 2012 I started writing a MUD in Go. (A MUD is a multi-user dungeon, the text-based online games that came before modern MMOs.) The commit from day two says "Basic chat finnally works," typo and all. A couple of weeks later I had usernames, a quit command, and a refactor I never finished. Then it sat there for thirteen years.
+
+## What the graph shows
+
+I combined three years of screenshots into one image and annotated it from my commit history. I added the dates of the model releases that mattered to me, plus a strip under 2025 and 2026 showing which AI tool co-authored my commits each week.
+
+![Annotated GitHub contribution graphs for 2024, 2025, and 2026, showing growth from 100 to 859 to 18,630 contributions, with project milestones, AI model release dates, and a weekly strip showing which AI model co-authored commits](/images/github-contributions-2024-2026-annotated-v2.webp)
+
+The late summer of 2024 flickers a little. I was building small multi-agent crews to summarize news, analyze policy documents, and document codebases. AI was the thing I was building, and I was still typing nearly all the code myself. My longest streak that year was five days.
+
+Spring 2025 brought the first agentic command-line tools, with Codex CLI in April and Claude Code's general release in May. You can see me kicking the tires with a couple of small React experiments, and then nothing for three months. The tools were interesting, but they weren't good enough yet to change how I worked.
+
+GPT-5 changed that. It came out on August 7, 2025, and five days later I started rebuilding [OptionalRule](https://www.optionalrule.com), my tabletop RPG blog. Two weeks after that I started on Tech Tavern, the site you're reading right now. August 2025 alone had nearly three times as many contributions as all of 2024.
+
+Opus is where it really took off. Anthropic released Claude Opus 4.5 in late November 2025, and over the holiday break I went back to that MUD from 2012 and started over. By the end of February it had more than 1,100 commits. It also has a good deal more than chat and a quit command.
+
+There's a fun detail buried in my history too. Claude Code signs its commits with a co-author line that names the model, so my repos hold a record of which model I was using and when. From Opus 4.7 on, every new Opus release shows up in my commits on the day it shipped. Apparently I'm a kid on Christmas morning about this stuff.
+
+## What I've been playing with
+
+Of the roughly 7,400 commits in my own repos this year, about 5,400 went into games and tabletop projects. More than half of those landed after 6 p.m. or before 8 a.m., and weekends got as much attention as any weekday. That's what a hobby looks like once it finally has room.
+
+The one that's eaten the most evenings lately is procedural dungeon generation for old-school D&D-style play, what the hobby calls OSR. Scattering rooms on a grid is easy. Generating a dungeon that feels like somebody built it for a reason is a wonderful problem. Mine plans the whole complex before it carves a single level, links the floors together, and can lay out a labyrinth corridors first and then find places for the rooms. Around that sits a turn-based party game with tactical combat and first-edition style rules. It's taken more than 2,000 commits since August, and I still generate dungeons just to see what comes out.
+
+The MUD grew into its own corner of the hobby, multiplayer and procedurally generated game worlds. It has another 2,000 commits this year. It runs on a tabletop rules system I wrote myself, inspired by gritty games like Harnmaster and Ironsworn, in a haunted frontier setting I've been writing alongside it. Then I built AI characters that log in over telnet like any other player, each with its own personality, and explore, fight, and talk to whoever's around. I can't tell you how happy that would have made me in 2012.
+
+This month it's procedural starships in Blender. My first attempts were terrible. My own notes describe one batch as "inoffensive but bland, mostly sticks," and a later one came out looking like a boat. So I threw out the approach and started again with a kit of modular parts. I spent evenings on this for no better reason than wanting to see a good spaceship at the end of it.
+
+Around those are a space command RPG, a local text-to-speech interface on an open model, and a personal assistant framework I keep tinkering with. My biggest day ever was Saturday, November 21, with 293 contributions, and almost none of it was client work. Most of it was me rebuilding parts of my RPG blog because I felt like it.
+
+Not all of it ships. Some of these are experiments I'll never open again, and that's fine. Being able to try an idea in an evening, laugh at the result, and throw it away is a big part of the fun.
+
+## The fun follows me to work
+
+About 60 percent of this year's contributions landed in client repositories, so you can see the volume in the graph but not the projects. March was the peak, with 4,093 contributions in a single month and roughly 3,200 of them client work.
+
+I'm probably undermining myself by saying this, but I deliver far more to my clients than I signed up for. Nobody asked me to. It just feels so good to get things done. An idea for improving a client's system used to mean a proposal, an estimate, and a few weeks of somebody's time. Now I can often build a working version and show them, then we decide together whether it's worth keeping.
+
+Some of my favorite work this year is the kind of mission-driven software Tech Tavern exists for. I built a decision-tree app that helps officials connect people with housing services, and a tool that checks casefiles against program requirements. Neither would have happened at this pace two years ago, at least not with me writing it.
+
+The speed comes with its own problems, and I've written about the [pathologies of agentic development at scale](/articles/2026/09/23/pathologies-of-agentic-development-at-scale/) and how I organize work around a [home repo](/articles/2026/11/12/the-home-repo-pattern/). Going faster only helps if the judgment keeps up. That's still my job, and it's the part that fifteen years of leading teams prepared me for.
+
+## A caveat about counting
+
+Commit counts are a terrible measure of productivity, and I know it. Agents commit in small increments, usually more often than I ever would by hand, so a commit in 2026 isn't the same unit as a commit in 2024. If you discount the recent numbers heavily, I wouldn't argue.
+
+The count I trust more is active days. That went from 46 in 2024 to 110 in 2025 to 349 this year. Some days I touched a client system, some days a game, but nearly every day I built something.
+
+I also know that a 175-day streak looks like a warning sign on paper. It's a fair thing to watch. For me, though, most of those days don't feel like work in the draining sense. A lot of them are play.
+
+## The list is still longer than my time
+
+I still can't get to everything I want to do. The list keeps growing, partly because finishing things gives me more ideas. But most days now I wake up excited about what I get to work on, and I'd missed that more than I realized.
+
+If you're a leader who drifted away from building the way I did, pick the project that's been on your someday list the longest and give it an evening. Make it the silly one, the one with no business case. Mine waited thirteen years.
+
+I'd love to hear whether your graph looks anything like mine, and what you've finally gotten around to building.
